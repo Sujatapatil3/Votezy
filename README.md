@@ -2,7 +2,7 @@
 
 Votezy is a web-based Online Voting Application developed using Java, Spring Boot, and MySQL. It allows election administrators to manage voters, candidates, voting activities, and election results through a simple web interface.
 
-## Features
+## Features -
 
 - Voter Registration and Management
 - Candidate Registration and Management
